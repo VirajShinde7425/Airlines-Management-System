@@ -10,6 +10,9 @@ import AdminFlights from "../pages/Admin/AdminFlights";
 import FlightResults from "../pages/Flights/FlightResults";
 import BookingReview from "../pages/Passenger/BookingReview";
 import Register from "../pages/Auth/Register";
+import ForgotPassword from "../pages/Auth/ForgotPassword";
+import ResetPassword from "../pages/Auth/ResetPassword";
+import FlightTracking from "../pages/Flights/FlightTracking";
 
 import ProtectedRoute from "../components/common/ProtectedRoute";
 
@@ -90,6 +93,32 @@ function AppRoutes() {
                 element={
                     <MainLayout>
                         <Register />
+                    </MainLayout>
+                }
+            />
+
+            <Route
+                path="/forgot-password"
+                element={
+                    <MainLayout>
+                        <ForgotPassword />
+                    </MainLayout>
+                }
+            />
+
+            <Route
+                path="/reset-password"
+                element={
+                    <MainLayout>
+                        <ResetPassword />
+                    </MainLayout>
+                }
+            />
+            <Route
+                path="/flight-tracking"
+                element={
+                    <MainLayout>
+                        <FlightTracking />
                     </MainLayout>
                 }
             />

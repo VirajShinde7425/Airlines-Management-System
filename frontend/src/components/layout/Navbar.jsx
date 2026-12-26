@@ -14,6 +14,11 @@ function Navbar() {
     const navLinks = [
         { label: "Home", path: "/", show: true },
         {
+            label: "Flight Tracking",
+            path: "/flight-tracking",
+            show: true,
+        },
+        {
             label: "My Bookings",
             path: "/my-bookings",
             show: role === "PASSENGER",

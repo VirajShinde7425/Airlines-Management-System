@@ -51,7 +51,11 @@ public class SecurityConfig {
                                 "/api/flights",
                                 "/api/flights/**"
                         ).permitAll()
-
+                        // Public live aircraft tracking
+                        .requestMatchers(
+                                HttpMethod.GET,
+                                "/api/tracking/**"
+                        ).permitAll()
                         // Swagger endpoints
                         .requestMatchers(
                                 "/error",
